@@ -1,6 +1,6 @@
 {
   "A-01": {
-    "class_name": "Arte e immagine nella scuola secondaria di I e II grado (DM 255/2023 - ex A-01 e ex A-17)",
+    "class_name": "Arte e immagine nella scuola secondaria di I e II grado (DM 255/2023 - ex A-01 ed ex A-17)",
     "degrees": [
       "LM-4",
       "LM-89",
@@ -10,9 +10,7 @@
       "LM-3",
       "LM-12",
       "DA-Pittura",
-      "DA-Scultura",
-      "DL-Disegno",
-      "DL-Storia dell'Arte"
+      "DA-Scultura"
     ],
     "total_cfu_required": 48,
     "valid_ssds": [
@@ -77,10 +75,10 @@
       "LM-80",
       "LM-84",
       "LM-89",
-      "LS-15",
       "LS-16",
-      "DL-Lettere",
-      "DL-Filologia"
+      "LS-15",
+      "Lettere",
+      "Classica"
     ],
     "total_cfu_required": 96,
     "valid_ssds": [
@@ -151,7 +149,7 @@
     ]
   },
   "A-12": {
-    "class_name": "Discipline letterarie I e II grado (D.M. 255/2023 - Unificata ex A-12 e ex A-22)",
+    "class_name": "Discipline letterarie negli istituti di istruzione secondaria di II grado (DM 255/2023 - ex A-12 ed ex A-22)",
     "degrees": [
       "LM-1",
       "LM-2",
@@ -163,22 +161,20 @@
       "LM-39",
       "LM-43",
       "LM-45",
-      "LM-65",
       "LM-80",
       "LM-84",
       "LM-89",
-      "LS-15",
       "LS-16",
-      "DL-Lettere",
-      "DL-Filosofia",
-      "DL-Storia"
+      "LS-15",
+      "Lettere",
+      "Filosofia"
     ],
     "total_cfu_required": 84,
     "valid_ssds": [
-      "L-FIL-LET/04",
       "L-FIL-LET/10",
       "L-FIL-LET/12",
       "L-LIN/01",
+      "L-FIL-LET/04",
       "M-GGR/01",
       "L-ANT/02",
       "L-ANT/03",
@@ -188,31 +184,19 @@
     ],
     "sub_conditions": [
       {
+        "name": "Letteratura Italiana e Linguistica (24 CFU)",
+        "min_cfu": 24,
+        "valid_ssds": [
+          "L-FIL-LET/10",
+          "L-FIL-LET/12",
+          "L-LIN/01"
+        ]
+      },
+      {
         "name": "Lingua e Letteratura Latina (12 CFU)",
         "min_cfu": 12,
         "valid_ssds": [
           "L-FIL-LET/04"
-        ]
-      },
-      {
-        "name": "Letteratura Italiana (12 CFU)",
-        "min_cfu": 12,
-        "valid_ssds": [
-          "L-FIL-LET/10"
-        ]
-      },
-      {
-        "name": "Linguistica Italiana (12 CFU)",
-        "min_cfu": 12,
-        "valid_ssds": [
-          "L-FIL-LET/12"
-        ]
-      },
-      {
-        "name": "Glottologia e Linguistica Generale (12 CFU)",
-        "min_cfu": 12,
-        "valid_ssds": [
-          "L-LIN/01"
         ]
       },
       {
@@ -223,7 +207,7 @@
         ]
       },
       {
-        "name": "Storia (24 CFU in L-ANT o M-STO)",
+        "name": "Storia Antica / Medievale / Moderna / Contemporanea (24 CFU)",
         "min_cfu": 24,
         "valid_ssds": [
           "L-ANT/02",
@@ -238,22 +222,11 @@
   "A-13": {
     "class_name": "Discipline letterarie, latino e greco nel liceo classico",
     "degrees": [
-      "LM-1",
-      "LM-2",
-      "LM-5",
-      "LM-10",
-      "LM-11",
-      "LM-14",
       "LM-15",
-      "LM-39",
-      "LM-43",
-      "LM-45",
-      "LM-84",
-      "LM-89",
       "LS-15",
-      "DL-Lettere Classiche"
+      "Lettere Classiche"
     ],
-    "total_cfu_required": 108,
+    "total_cfu_required": 120,
     "valid_ssds": [
       "L-FIL-LET/02",
       "L-FIL-LET/04",
@@ -280,35 +253,16 @@
         ]
       },
       {
-        "name": "Letteratura Italiana (12 CFU)",
-        "min_cfu": 12,
+        "name": "Letteratura e Linguistica Italiana (24 CFU)",
+        "min_cfu": 24,
         "valid_ssds": [
-          "L-FIL-LET/10"
-        ]
-      },
-      {
-        "name": "Linguistica Italiana (6 CFU)",
-        "min_cfu": 6,
-        "valid_ssds": [
-          "L-FIL-LET/12"
-        ]
-      },
-      {
-        "name": "Glottologia e Linguistica Generale (12 CFU)",
-        "min_cfu": 12,
-        "valid_ssds": [
+          "L-FIL-LET/10",
+          "L-FIL-LET/12",
           "L-LIN/01"
         ]
       },
       {
-        "name": "Geografia (6 CFU)",
-        "min_cfu": 6,
-        "valid_ssds": [
-          "M-GGR/01"
-        ]
-      },
-      {
-        "name": "Storia Greca e Romana (24 CFU)",
+        "name": "Storia Antica Greca e Romana (24 CFU)",
         "min_cfu": 24,
         "valid_ssds": [
           "L-ANT/02",
@@ -442,8 +396,8 @@
       "LS-58",
       "LS-96",
       "LS-98",
-      "DL-Filosofia",
-      "DL-Storia"
+      "Filosofia",
+      "Storia"
     ],
     "total_cfu_required": 60,
     "valid_ssds": [
@@ -451,36 +405,28 @@
       "M-FIL/02",
       "M-FIL/03",
       "M-FIL/06",
-      "M-FIL/07",
-      "M-FIL/08",
       "M-STO/01",
       "M-STO/02",
-      "M-STO/04",
-      "L-ANT/02",
-      "L-ANT/03"
+      "M-STO/04"
     ],
     "sub_conditions": [
       {
-        "name": "Filosofia (36 CFU)",
-        "min_cfu": 36,
+        "name": "Filosofia (30 CFU)",
+        "min_cfu": 30,
         "valid_ssds": [
           "M-FIL/01",
           "M-FIL/02",
           "M-FIL/03",
-          "M-FIL/06",
-          "M-FIL/07",
-          "M-FIL/08"
+          "M-FIL/06"
         ]
       },
       {
-        "name": "Storia (24 CFU)",
-        "min_cfu": 24,
+        "name": "Storia (30 CFU)",
+        "min_cfu": 30,
         "valid_ssds": [
           "M-STO/01",
           "M-STO/02",
-          "M-STO/04",
-          "L-ANT/02",
-          "L-ANT/03"
+          "M-STO/04"
         ]
       }
     ]
@@ -494,10 +440,10 @@
       "LM-4",
       "LS-20",
       "LS-45",
-      "DL-Fisica",
-      "DL-Matematica"
+      "Fisica",
+      "Matematica"
     ],
-    "total_cfu_required": 30,
+    "total_cfu_required": 60,
     "valid_ssds": [
       "FIS/01",
       "FIS/02",
@@ -510,8 +456,8 @@
     ],
     "sub_conditions": [
       {
-        "name": "Discipline Fisiche (24 CFU)",
-        "min_cfu": 24,
+        "name": "Fisica Sperimentale e Teorica (40 CFU)",
+        "min_cfu": 40,
         "valid_ssds": [
           "FIS/01",
           "FIS/02",
@@ -522,8 +468,8 @@
         ]
       },
       {
-        "name": "Discipline Matematiche (6 CFU)",
-        "min_cfu": 6,
+        "name": "Matematica di Supporto (20 CFU)",
+        "min_cfu": 20,
         "valid_ssds": [
           "MAT/03",
           "MAT/05"
@@ -541,34 +487,43 @@
       "LM-32",
       "LS-45",
       "LS-50",
-      "DL-Matematica"
+      "Matematica",
+      "Informatica"
     ],
-    "total_cfu_required": 36,
+    "total_cfu_required": 80,
     "valid_ssds": [
       "MAT/02",
       "MAT/03",
       "MAT/05",
       "MAT/06",
       "MAT/07",
-      "MAT/08"
+      "MAT/08",
+      "INF/01"
     ],
     "sub_conditions": [
       {
-        "name": "Analisi e Geometria (18 CFU)",
-        "min_cfu": 18,
+        "name": "Analisi e Geometria (30 CFU)",
+        "min_cfu": 30,
         "valid_ssds": [
           "MAT/03",
           "MAT/05"
         ]
       },
       {
-        "name": "Algebra, Fisica Matematica o Probabilità (18 CFU)",
-        "min_cfu": 18,
+        "name": "Algebra e Fisica Matematica (30 CFU)",
+        "min_cfu": 30,
         "valid_ssds": [
           "MAT/02",
-          "MAT/06",
           "MAT/07",
           "MAT/08"
+        ]
+      },
+      {
+        "name": "Probabilità / Informatica (20 CFU)",
+        "min_cfu": 20,
+        "valid_ssds": [
+          "MAT/06",
+          "INF/01"
         ]
       }
     ]
@@ -581,86 +536,66 @@
       "LM-44",
       "LS-45",
       "LS-20",
-      "DL-Matematica",
-      "DL-Fisica"
+      "Matematica",
+      "Fisica"
     ],
-    "total_cfu_required": 60,
+    "total_cfu_required": 90,
     "valid_ssds": [
       "MAT/03",
       "MAT/05",
-      "MAT/02",
-      "MAT/06",
       "MAT/07",
-      "MAT/08",
       "FIS/01",
       "FIS/02",
-      "FIS/03",
-      "FIS/04",
-      "FIS/05"
+      "FIS/03"
     ],
     "sub_conditions": [
       {
-        "name": "Matematica (30 CFU)",
-        "min_cfu": 30,
+        "name": "Matematica (45 CFU)",
+        "min_cfu": 45,
         "valid_ssds": [
-          "MAT/02",
           "MAT/03",
           "MAT/05",
-          "MAT/06",
-          "MAT/07",
-          "MAT/08"
+          "MAT/07"
         ]
       },
       {
-        "name": "Fisica (30 CFU)",
-        "min_cfu": 30,
+        "name": "Fisica (45 CFU)",
+        "min_cfu": 45,
         "valid_ssds": [
           "FIS/01",
           "FIS/02",
-          "FIS/03",
-          "FIS/04",
-          "FIS/05"
+          "FIS/03"
         ]
       }
     ]
   },
   "A-28": {
-    "class_name": "Matematica e scienze nella scuola secondaria di I grado (DM 221/2023)",
+    "class_name": "Matematica e scienze nella scuola secondaria di I grado (DM 221/2023 - 132 CFU su 6 settori)",
     "degrees": [
+      "LM-40",
+      "LM-17",
       "LM-6",
       "LM-8",
-      "LM-9",
-      "LM-17",
-      "LM-40",
-      "LM-44",
-      "LM-54",
       "LM-60",
       "LM-69",
-      "LM-74",
-      "LM-75",
-      "LS-6",
       "LS-45",
-      "LS-62",
-      "DL-Biologia",
-      "DL-Matematica",
-      "DL-Fisica",
-      "DL-Chimica"
+      "LS-20",
+      "LS-7",
+      "Scienze Biologiche",
+      "Scienze Naturali"
     ],
     "total_cfu_required": 132,
     "valid_ssds": [
       "MAT/01",
       "MAT/02",
       "MAT/03",
-      "MAT/04",
       "MAT/05",
       "MAT/06",
       "MAT/07",
       "MAT/08",
       "FIS/01",
       "FIS/02",
-      "FIS/03",
-      "FIS/04",
-      "FIS/05",
+      "FIS/07",
       "CHIM/01",
       "CHIM/02",
       "CHIM/03",
@@ -668,8 +603,10 @@
       "BIO/01",
       "BIO/03",
       "BIO/05",
+      "BIO/09",
       "GEO/01",
-      "GEO/04"
+      "GEO/04",
+      "GEO/07"
     ],
     "sub_conditions": [
       {
@@ -679,7 +616,6 @@
           "MAT/01",
           "MAT/02",
           "MAT/03",
-          "MAT/04",
           "MAT/05",
           "MAT/06",
           "MAT/07",
@@ -692,9 +628,7 @@
         "valid_ssds": [
           "FIS/01",
           "FIS/02",
-          "FIS/03",
-          "FIS/04",
-          "FIS/05"
+          "FIS/07"
         ]
       },
       {
@@ -708,12 +642,13 @@
         ]
       },
       {
-        "name": "Biologia (12 CFU)",
-        "min_cfu": 12,
+        "name": "Biologia / Botanica / Zoologia (30 CFU)",
+        "min_cfu": 30,
         "valid_ssds": [
           "BIO/01",
           "BIO/03",
-          "BIO/05"
+          "BIO/05",
+          "BIO/09"
         ]
       },
       {
@@ -721,22 +656,20 @@
         "min_cfu": 12,
         "valid_ssds": [
           "GEO/01",
-          "GEO/04"
+          "GEO/04",
+          "GEO/07"
         ]
       },
       {
-        "name": "Ulteriori CFU Scientifici Integrativi (54 CFU)",
-        "min_cfu": 54,
+        "name": "Scienze Complementari (36 CFU)",
+        "min_cfu": 36,
         "valid_ssds": [
-          "MAT/01",
-          "MAT/02",
           "MAT/03",
           "MAT/05",
           "FIS/01",
-          "FIS/02",
-          "CHIM/01",
+          "CHIM/03",
           "BIO/01",
-          "GEO/01"
+          "GEO/04"
         ]
       }
     ]
@@ -750,10 +683,10 @@
       "LM-66",
       "LS-23",
       "LS-35",
-      "DL-Informatica",
-      "DL-Ingegneria Informatica"
+      "Informatica",
+      "Ingegneria Informatica"
     ],
-    "total_cfu_required": 36,
+    "total_cfu_required": 48,
     "valid_ssds": [
       "INF/01",
       "ING-INF/05",
@@ -761,12 +694,19 @@
     ],
     "sub_conditions": [
       {
-        "name": "Informatica e Sistemi di Elaborazione (36 CFU)",
+        "name": "Informatica / Sistemi di Elaborazione (36 CFU)",
         "min_cfu": 36,
         "valid_ssds": [
           "INF/01",
-          "ING-INF/05",
-          "MAT/08"
+          "ING-INF/05"
+        ]
+      },
+      {
+        "name": "Calcolo Numerico / Matematica Discreta (12 CFU)",
+        "min_cfu": 12,
+        "valid_ssds": [
+          "MAT/08",
+          "INF/01"
         ]
       }
     ]
@@ -782,8 +722,9 @@
       "LMG/01",
       "LS-64",
       "LS-84",
-      "DL-Giurisprudenza",
-      "DL-Economia"
+      "Giurisprudenza",
+      "Economia e Commercio",
+      "Scienze Politiche"
     ],
     "total_cfu_required": 96,
     "valid_ssds": [
@@ -791,32 +732,28 @@
       "IUS/04",
       "IUS/09",
       "IUS/10",
-      "IUS/12",
       "SECS-P/01",
       "SECS-P/02",
-      "SECS-P/07",
-      "SECS-P/08"
+      "SECS-P/07"
     ],
     "sub_conditions": [
       {
-        "name": "Diritto (48 CFU)",
+        "name": "Diritto Privato / Pubblico / Commerciale (48 CFU)",
         "min_cfu": 48,
         "valid_ssds": [
           "IUS/01",
           "IUS/04",
           "IUS/09",
-          "IUS/10",
-          "IUS/12"
+          "IUS/10"
         ]
       },
       {
-        "name": "Economia (48 CFU)",
+        "name": "Economia Politica e Aziendale (48 CFU)",
         "min_cfu": 48,
         "valid_ssds": [
           "SECS-P/01",
           "SECS-P/02",
-          "SECS-P/07",
-          "SECS-P/08"
+          "SECS-P/07"
         ]
       }
     ]
@@ -831,29 +768,29 @@
       "LM-77",
       "LS-45",
       "LS-50",
-      "DL-Matematica",
-      "DL-Statistica"
+      "Economia",
+      "Matematica"
     ],
-    "total_cfu_required": 36,
+    "total_cfu_required": 48,
     "valid_ssds": [
-      "MAT/05",
       "MAT/06",
-      "MAT/07",
       "MAT/08",
-      "SECS-S/01",
       "SECS-S/06"
     ],
     "sub_conditions": [
       {
-        "name": "Matematica Applicata e Statistica (36 CFU)",
-        "min_cfu": 36,
+        "name": "Matematica Finanziaria ed Attuariale (24 CFU)",
+        "min_cfu": 24,
         "valid_ssds": [
-          "MAT/05",
-          "MAT/06",
-          "MAT/07",
-          "MAT/08",
-          "SECS-S/01",
           "SECS-S/06"
+        ]
+      },
+      {
+        "name": "Probabilità e Statistica Applicata (24 CFU)",
+        "min_cfu": 24,
+        "valid_ssds": [
+          "MAT/06",
+          "MAT/08"
         ]
       }
     ]
@@ -868,9 +805,8 @@
       "LS-6",
       "LS-62",
       "LS-82",
-      "DL-Biologia",
-      "DL-Scienze Naturali",
-      "DL-Chimica"
+      "Biologia",
+      "Chimica"
     ],
     "total_cfu_required": 84,
     "valid_ssds": [
@@ -878,9 +814,7 @@
       "BIO/03",
       "BIO/05",
       "CHIM/01",
-      "CHIM/02",
       "CHIM/03",
-      "CHIM/06",
       "GEO/01",
       "GEO/04"
     ],
@@ -899,26 +833,15 @@
         "min_cfu": 24,
         "valid_ssds": [
           "CHIM/01",
-          "CHIM/02",
-          "CHIM/03",
-          "CHIM/06"
+          "CHIM/03"
         ]
       },
       {
-        "name": "Geologia / Scienze della Terra (12 CFU)",
-        "min_cfu": 12,
+        "name": "Geologia e Scienze della Terra (24 CFU)",
+        "min_cfu": 24,
         "valid_ssds": [
           "GEO/01",
           "GEO/04"
-        ]
-      },
-      {
-        "name": "Ulteriori CFU Naturalistici (24 CFU)",
-        "min_cfu": 24,
-        "valid_ssds": [
-          "BIO/01",
-          "CHIM/01",
-          "GEO/01"
         ]
       }
     ]
@@ -931,13 +854,12 @@
       "LM-94",
       "LS-39",
       "LS-43",
-      "DL-Lingue"
+      "Lingue e Letterature Straniere"
     ],
     "total_cfu_required": 36,
     "valid_ssds": [
       "L-LIN/03",
-      "L-LIN/04",
-      "L-LIN/01"
+      "L-LIN/04"
     ],
     "sub_conditions": [
       {
@@ -948,11 +870,10 @@
         ]
       },
       {
-        "name": "Letteratura Francese o Linguistica (18 CFU)",
+        "name": "Letteratura Francese (18 CFU)",
         "min_cfu": 18,
         "valid_ssds": [
-          "L-LIN/03",
-          "L-LIN/01"
+          "L-LIN/03"
         ]
       }
     ]
@@ -965,13 +886,12 @@
       "LM-94",
       "LS-39",
       "LS-43",
-      "DL-Lingue"
+      "Lingue e Letterature Straniere"
     ],
     "total_cfu_required": 36,
     "valid_ssds": [
       "L-LIN/10",
-      "L-LIN/12",
-      "L-LIN/01"
+      "L-LIN/12"
     ],
     "sub_conditions": [
       {
@@ -982,11 +902,10 @@
         ]
       },
       {
-        "name": "Letteratura Inglese o Linguistica (18 CFU)",
+        "name": "Letteratura Inglese (18 CFU)",
         "min_cfu": 18,
         "valid_ssds": [
-          "L-LIN/10",
-          "L-LIN/01"
+          "L-LIN/10"
         ]
       }
     ]
@@ -999,16 +918,16 @@
       "LM-94",
       "LS-39",
       "LS-43",
-      "Madrelingua"
+      "Madrelingua Francese"
     ],
-    "total_cfu_required": 12,
+    "total_cfu_required": 24,
     "valid_ssds": [
       "L-LIN/04"
     ],
     "sub_conditions": [
       {
-        "name": "Lingua e Cultura Francese (12 CFU)",
-        "min_cfu": 12,
+        "name": "Lingua e Cultura Francese (24 CFU)",
+        "min_cfu": 24,
         "valid_ssds": [
           "L-LIN/04"
         ]
@@ -1023,16 +942,16 @@
       "LM-94",
       "LS-39",
       "LS-43",
-      "Madrelingua"
+      "Madrelingua Inglese"
     ],
-    "total_cfu_required": 12,
+    "total_cfu_required": 24,
     "valid_ssds": [
       "L-LIN/12"
     ],
     "sub_conditions": [
       {
-        "name": "Lingua e Cultura Inglese (12 CFU)",
-        "min_cfu": 12,
+        "name": "Lingua e Cultura Inglese (24 CFU)",
+        "min_cfu": 24,
         "valid_ssds": [
           "L-LIN/12"
         ]
@@ -1047,20 +966,22 @@
       "LM-44",
       "LM-4",
       "LS-20",
-      "Diploma Tecnico"
+      "Diploma Tecnico Industriale"
     ],
     "total_cfu_required": 24,
     "valid_ssds": [
       "FIS/01",
-      "FIS/03"
+      "FIS/03",
+      "FIS/07"
     ],
     "sub_conditions": [
       {
-        "name": "Fisica Sperimentale e Laboratorio (24 CFU)",
+        "name": "Laboratorio e Fisica Sperimentale (24 CFU)",
         "min_cfu": 24,
         "valid_ssds": [
           "FIS/01",
-          "FIS/03"
+          "FIS/03",
+          "FIS/07"
         ]
       }
     ]
